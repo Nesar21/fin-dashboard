@@ -1,5 +1,7 @@
 # Finance Dashboard UI — Zorvyn Internship Assessment
 
+**🌍 Live Demo:** [https://fin-dashboard-brown.vercel.app/](https://fin-dashboard-brown.vercel.app/)
+
 ![Landing Experience](./images/Screenshot%202026-04-05%20at%2018.59.44.png)
 
 A functional, state-driven, and highly polished Finance Dashboard built for the **Frontend Developer Intern assignment at Zorvyn FinTech Pvt. Ltd.** 
